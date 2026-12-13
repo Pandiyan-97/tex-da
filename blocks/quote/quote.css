@@ -1,0 +1,14 @@
+.quote blockquote {
+    margin: 0;
+    padding: 1rem 1.5rem;
+    border-left: 4px solid var(--link-color);
+    font-size: 1.5rem;
+    font-style: italic;
+}
+
+.quote cite {
+    display: block;
+    margin: 0.5rem 0 0 1.5rem;
+    font-style: normal;
+    font-weight: bold;
+}
